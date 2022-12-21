@@ -1,2 +1,3 @@
 Initial database schema
-![ticketDB](https://user-images.githubusercontent.com/53330328/208778952-a6825ffe-2389-4475-839d-f55e0483f78b.PNG)
+
+![TICKET_BOOKING](https://user-images.githubusercontent.com/53330328/208966834-2b165e8f-56fe-41b0-afba-66cf02de3a0c.JPG)
